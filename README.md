@@ -1,5 +1,9 @@
 # LearnMate — LSA Service Booking API
 
+**Candidate:** Dhanashree Shinde  
+**Position:** Python Backend Developer  
+**Email:** shindedhanshree1210@gmail.com
+
 A backend service for managing Learning Support Assistant (LSA) discovery, booking requests, and mock payment processing.
 
 The project is built using Django REST Framework and PostgreSQL, with a focus on clean REST API design, relational database modeling, validation, transaction handling, query optimization, automated testing, and CI/CD.
