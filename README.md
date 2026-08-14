@@ -280,6 +280,24 @@ Database operations involved in booking and payment creation are wrapped in a tr
 
 ---
 
+# API Demonstration
+
+### LSA Search
+
+<img width="2452" height="1435" alt="LSA Search Output" src="https://github.com/user-attachments/assets/b0f5dec9-0596-426e-b1c1-0a513bafed00" />
+
+### Booking Creation
+
+<img width="602" height="338" alt="image" src="https://github.com/user-attachments/assets/a18dba38-b88c-44cf-a1d0-0457a747dccd" />
+
+<img width="602" height="328" alt="image" src="https://github.com/user-attachments/assets/afe78737-53e5-44f1-8638-848c4f36ab32" />
+
+### CI/CD
+
+<img width="1713" height="814" alt="image" src="https://github.com/user-attachments/assets/60797096-6a09-4758-8434-9e8bac0f5e45" />
+
+---
+
 # Database Design
 
 The application uses PostgreSQL with Django ORM.
